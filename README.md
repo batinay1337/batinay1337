@@ -10,7 +10,7 @@
 
 <a href="https://linkedin.com/in/batinay"><img src="https://img.shields.io/badge/LinkedIn-batinay-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:batinayunsel@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://benitaniapp.com"><img src="https://img.shields.io/badge/Beni_Tanı-benitaniapp.com-7B5CFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Beni Tanı" /></a>
+<a href="https://benitaniapp.com/?utm_source=github&amp;utm_medium=profile_readme&amp;utm_campaign=github_profile&amp;utm_content=header_badge"><img src="https://img.shields.io/badge/Beni_Tanı-benitaniapp.com-7B5CFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Beni Tanı" /></a>
 <a href="https://batinay.medium.com"><img src="https://img.shields.io/badge/Medium-Blog-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
 
 <img src="https://komarev.com/ghpvc/?username=batinay1337&label=profile%20views&color=4F7CFF&style=flat-square" alt="Profile views" />
@@ -45,7 +45,7 @@ const batinay = {
 ### <img src="assets/icons/cards.svg" width="26" align="absmiddle" alt="" />&nbsp; Beni Tanı
 **Multiplayer "get to know each other" card game.** Live on iOS, Android and the Web.
 
-<a href="https://benitaniapp.com"><img src="https://img.shields.io/badge/Web-benitaniapp.com-7B5CFF?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+<a href="https://benitaniapp.com/?utm_source=github&amp;utm_medium=profile_readme&amp;utm_campaign=github_profile&amp;utm_content=featured_card"><img src="https://img.shields.io/badge/Web-benitaniapp.com-7B5CFF?style=flat-square&logo=googlechrome&logoColor=white" /></a>
 <img src="https://img.shields.io/badge/iOS-App_Store-0D96F6?style=flat-square&logo=apple&logoColor=white" />
 <img src="https://img.shields.io/badge/Android-Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" />
 
@@ -68,7 +68,7 @@ const batinay = {
 
 | | Role | Highlights |
 |:--|:--|:--|
-| **2026 →** | **Co-founder & Lead Mobile / Web Developer**<br/>[Beni Tanı](https://benitaniapp.com) | Designed, built and launched the product end to end on the App Store, Google Play and the Web |
+| **2026 →** | **Co-founder & Lead Mobile / Web Developer**<br/>[Beni Tanı](https://benitaniapp.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=experience) | Designed, built and launched the product end to end on the App Store, Google Play and the Web |
 | **2023 – 2026** | **Mobile & Web Developer**<br/>QWERTY Software & Solutions · İzmir | Built a **biometric authentication SDK in Swift** used in client React Native apps · Cross-platform apps with biometric and digital signature workflows · **GitHub Actions CI/CD** that cut deployment time by **40%** · XCTest and SDK docs |
 | **2021 – 2022** | **Community Intern**<br/>Patika.dev · İzmir | Supported a **25,000+** developer community · Ran Q&A sessions, live events and workshops · Ran HackerRank assessments for bootcamp candidates |
 | **2020 – 2024** | **B.Sc. Computer Engineering**<br/>Yaşar University | English-taught · **Google Developer Student Clubs** Core Team Lead |
@@ -134,7 +134,7 @@ const batinay = {
 ### <img src="assets/icons/send.svg" width="30" align="absmiddle" alt="" />&nbsp; Let's build something
 
 I like hard mobile problems: real-time sync, audio, payments and getting a product from zero to the stores.<br/>
-**[LinkedIn](https://linkedin.com/in/batinay)** · **[Email](mailto:batinayunsel@gmail.com)** · **[Beni Tanı](https://benitaniapp.com)** · **[Achordy](https://apps.apple.com/app/id6742419870)**
+**[LinkedIn](https://linkedin.com/in/batinay)** · **[Email](mailto:batinayunsel@gmail.com)** · **[Beni Tanı](https://benitaniapp.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=footer)** · **[Achordy](https://apps.apple.com/app/id6742419870)**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F7CFF,50:7B5CFF,100:22D3EE&height=110&section=footer" width="100%" alt="" />
 
