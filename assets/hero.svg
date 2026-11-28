@@ -75,10 +75,10 @@
     <g class="fade d5 sans" font-size="14" fill="#CBD5E1">
       <rect x="64" y="282" width="138" height="34" rx="10" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.08"/>
       <text x="82" y="304">📍 İzmir, Türkiye</text>
-      <rect x="214" y="282" width="150" height="34" rx="10" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.08"/>
-      <text x="232" y="304">🚀 3+ years shipping</text>
-      <rect x="376" y="282" width="196" height="34" rx="10" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.08"/>
-      <text x="394" y="304">📱 iOS · Android · Web</text>
+      <rect x="214" y="282" width="184" height="34" rx="10" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.08"/>
+      <text x="306" y="304" text-anchor="middle">🚀 3+ years shipping</text>
+      <rect x="410" y="282" width="200" height="34" rx="10" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.08"/>
+      <text x="510" y="304" text-anchor="middle">📱 iOS · Android · Web</text>
     </g>
 
     <!-- Right: phone with live equalizer and detected chord -->

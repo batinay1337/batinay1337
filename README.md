@@ -49,12 +49,6 @@ const batinay = {
 <img src="https://img.shields.io/badge/iOS-App_Store-0D96F6?style=flat-square&logo=apple&logoColor=white" />
 <img src="https://img.shields.io/badge/Android-Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" />
 
-- One **React Native (Expo SDK 54, New Architecture)** + TypeScript codebase for 3 platforms
-- **Real-time multiplayer rooms** with Socket.IO, resilient reconnects, Zustand and offline-aware delta sync
-- **React Native Web** client: routing, cookie-based refresh-token auth, localized metadata
-- **RevenueCat** purchases and time-limited rentals with webhook-driven grants, coupons, referrals and loyalty
-- Google & Apple Sign-In, FCM push, universal links, TR/EN, Sentry, Jest + RTL
-
 </td>
 <td width="50%" valign="top">
 
@@ -63,12 +57,6 @@ const batinay = {
 
 <a href="https://apps.apple.com/app/id6742419870"><img src="https://img.shields.io/badge/iOS-App_Store-0D96F6?style=flat-square&logo=apple&logoColor=white" /></a>
 <img src="https://img.shields.io/badge/Android-coming_soon-414141?style=flat-square&logo=android&logoColor=white" />
-
-- Started in **SwiftUI** (with an Apple Watch metronome), now ported to **React Native** for iOS and Android
-- **Audio engine written from scratch in TypeScript:** FFT, YIN pitch detection, chroma-based chord recognition
-- Song analysis: **key** (Krumhansl profiles), **tempo** and chord timelines from MP3/M4A/WAV files
-- Sample-accurate metronome on the audio clock, plus a tempo trainer game
-- Guitar, bass, ukulele, violin and **bağlama**, with alternate tunings. RevenueCat subscriptions
 
 </td>
 </tr>
