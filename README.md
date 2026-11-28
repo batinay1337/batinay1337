@@ -46,8 +46,8 @@ const batinay = {
 **Multiplayer "get to know each other" card game.** Live on iOS, Android and the Web.
 
 <a href="https://benitaniapp.com/?utm_source=github&amp;utm_medium=profile_readme&amp;utm_campaign=batinay1337_github_profile&amp;utm_content=featured_card"><img src="https://img.shields.io/badge/Web-benitaniapp.com-7B5CFF?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-<img src="https://img.shields.io/badge/iOS-App_Store-0D96F6?style=flat-square&logo=apple&logoColor=white" />
-<img src="https://img.shields.io/badge/Android-Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" />
+<a href="https://apps.apple.com/app/id6757826560?ct=batinay1337_github_profile&amp;utm_source=github&amp;utm_medium=profile_readme&amp;utm_campaign=batinay1337_github_profile&amp;utm_content=featured_card"><img src="https://img.shields.io/badge/iOS-App_Store-0D96F6?style=flat-square&logo=apple&logoColor=white" /></a>
+<a href="https://play.google.com/store/apps/details?id=com.ramazansancar.benitani&amp;referrer=utm_source%3Dgithub%26utm_medium%3Dprofile_readme%26utm_campaign%3Dbatinay1337_github_profile%26utm_content%3Dfeatured_card"><img src="https://img.shields.io/badge/Android-Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a>
 
 </td>
 <td width="50%" valign="top">
