@@ -19,30 +19,30 @@
 
 ---
 
-## 👋 About me
+## <img src="assets/icons/user.svg" width="30" align="absmiddle" alt="" />&nbsp; About me
 
 ```ts
 const batinay = {
   role:       "Mobile & Web Developer",
-  basedIn:    "İzmir, Türkiye 🇹🇷",
+  basedIn:    "İzmir, Türkiye",
   experience: "3+ years shipping production apps",
   now:        "Co-founder & Lead Mobile / Web Developer @ Beni Tanı",
   education:  "B.Sc. Computer Engineering · Yaşar University",
   approach:   "One TypeScript codebase where it makes sense, native Swift where it matters",
-  loves:      ["real-time features", "in-app purchases", "offline-first data", "CI/CD", "music 🎸"],
+  loves:      ["real-time features", "in-app purchases", "offline-first data", "CI/CD", "music"],
   languages:  ["Turkish (native)", "English (professional)"],
 };
 ```
 
 ---
 
-## 🚀 Featured work
+## <img src="assets/icons/sparkles.svg" width="30" align="absmiddle" alt="" />&nbsp; Featured work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🃏 Beni Tanı
+### <img src="assets/icons/cards.svg" width="26" align="absmiddle" alt="" />&nbsp; Beni Tanı
 **Multiplayer "get to know each other" card game.** Live on iOS, Android and the Web.
 
 <a href="https://benitaniapp.com"><img src="https://img.shields.io/badge/Web-benitaniapp.com-7B5CFF?style=flat-square&logo=googlechrome&logoColor=white" /></a>
@@ -52,7 +52,7 @@ const batinay = {
 </td>
 <td width="50%" valign="top">
 
-### 🎸 Achordy
+### <img src="assets/icons/music.svg" width="26" align="absmiddle" alt="" />&nbsp; Achordy
 **Tuner, chord detection and metronome for musicians.** Live on the App Store.
 
 <a href="https://apps.apple.com/app/id6742419870"><img src="https://img.shields.io/badge/iOS-App_Store-0D96F6?style=flat-square&logo=apple&logoColor=white" /></a>
@@ -64,7 +64,7 @@ const batinay = {
 
 ---
 
-## 💼 Experience
+## <img src="assets/icons/briefcase.svg" width="30" align="absmiddle" alt="" />&nbsp; Experience
 
 | | Role | Highlights |
 |:--|:--|:--|
@@ -75,7 +75,7 @@ const batinay = {
 
 ---
 
-## 🛠 Tech stack
+## <img src="assets/icons/layers.svg" width="30" align="absmiddle" alt="" />&nbsp; Tech stack
 
 <table>
 <tr>
@@ -106,7 +106,7 @@ const batinay = {
 
 ---
 
-## 📊 GitHub at a glance
+## <img src="assets/icons/chart.svg" width="30" align="absmiddle" alt="" />&nbsp; GitHub at a glance
 
 <div align="center">
 
@@ -131,7 +131,7 @@ const batinay = {
 
 <div align="center">
 
-### 🤝 Let's build something
+### <img src="assets/icons/send.svg" width="30" align="absmiddle" alt="" />&nbsp; Let's build something
 
 I like hard mobile problems: real-time sync, audio, payments and getting a product from zero to the stores.<br/>
 **[LinkedIn](https://linkedin.com/in/batinay)** · **[Email](mailto:batinayunsel@gmail.com)** · **[Beni Tanı](https://benitaniapp.com)** · **[Achordy](https://apps.apple.com/app/id6742419870)**
